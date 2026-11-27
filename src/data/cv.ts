@@ -95,19 +95,6 @@ export const cvData: CvProfile = {
       technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Zod", "Render"],
       repoUrl: "https://github.com/batuhanseckin0/personal-cv-ai",
     },
-    {
-      id: "proj-task-api",
-      name: "Workflow & Task Tracker (Sample)",
-      tagline: "Collaborative task board with role-based access and REST API",
-      description:
-        "Full-stack web application for team sprint tracking with filtering, audit logs, and automated CI checks.",
-      highlights: [
-        "Implemented clean modular API routes with comprehensive unit and route-level tests.",
-        "Designed responsive keyboard-accessible UI with light and dark themes.",
-      ],
-      technologies: ["React", "Node.js", "PostgreSQL", "GitHub Actions"],
-      repoUrl: "https://github.com/yourusername/task-tracker",
-    },
   ],
   skills: [
     {

@@ -16,7 +16,7 @@ export function ProjectsSection({ items, onAskAbout }: ProjectsSectionProps) {
         </h2>
       </div>
 
-      <div className="grid gap-4 sm:grid-cols-2">
+      <div className={items.length === 1 ? "grid gap-4" : "grid gap-4 sm:grid-cols-2"}>
         {items.map((project) => (
           <article
             key={project.id}
