@@ -7,15 +7,18 @@ import type { CvProfile } from "@/data/cv";
 export function buildSystemPrompt(profile: CvProfile): string {
   const linksText = profile.links.map((l) => `- ${l.label}: ${l.url}`).join("\n");
 
-  const experienceText = profile.experience
-    .map(
-      (exp) =>
-        `### ${exp.role} at ${exp.company} (${exp.period}, ${exp.location})\n` +
-        `${exp.summary}\n` +
-        `Highlights:\n${exp.highlights.map((h) => `- ${h}`).join("\n")}\n` +
-        `Technologies: ${exp.technologies.join(", ")}`
-    )
-    .join("\n\n");
+  const experienceText =
+    profile.experience.length > 0
+      ? profile.experience
+          .map(
+            (exp) =>
+              `### ${exp.role} at ${exp.company} (${exp.period}, ${exp.location})\n` +
+              `${exp.summary}\n` +
+              `Highlights:\n${exp.highlights.map((h) => `- ${h}`).join("\n")}\n` +
+              `Technologies: ${exp.technologies.join(", ")}`
+          )
+          .join("\n\n")
+      : "No prior formal work experience yet (currently focusing on undergraduate studies and personal projects).";
 
   const projectsText = profile.projects
     .map(

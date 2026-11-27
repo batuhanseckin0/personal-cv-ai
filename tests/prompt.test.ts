@@ -11,5 +11,6 @@ test("buildSystemPrompt includes profile details and grounding rules", () => {
   assert.match(prompt, /STRICT RULES:/);
   assert.match(prompt, /Ground every factual claim strictly in the CV DATA below/);
   assert.match(prompt, new RegExp(cvData.projects[0].name));
-  assert.match(prompt, new RegExp(cvData.experience[0].company));
+  assert.match(prompt, new RegExp(cvData.education[0].institution));
+  assert.match(prompt, /No prior formal work experience yet/);
 });

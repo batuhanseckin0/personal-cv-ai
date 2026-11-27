@@ -51,7 +51,9 @@ export function CvPageClient({ profile }: CvPageClientProps) {
 
         <div className="grid gap-6 lg:grid-cols-3">
           <div className="space-y-6 lg:col-span-2">
-            <ExperienceSection items={profile.experience} onAskAbout={handleOpenChat} />
+            {profile.experience.length > 0 ? (
+              <ExperienceSection items={profile.experience} onAskAbout={handleOpenChat} />
+            ) : null}
             <ProjectsSection items={profile.projects} onAskAbout={handleOpenChat} />
           </div>
 

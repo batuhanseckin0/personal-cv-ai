@@ -80,37 +80,7 @@ export const cvData: CvProfile = {
       handle: "linkedin.com/in/yourusername",
     },
   ],
-  experience: [
-    {
-      id: "exp-1",
-      role: "Full-Stack Software Engineer (Sample)",
-      company: "Example Tech Studio",
-      location: "Istanbul / Remote",
-      period: "2024 – Present",
-      summary:
-        "Designing and shipping customer-facing TypeScript/Next.js web applications and backend services.",
-      highlights: [
-        "Built end-to-end full-stack features with Next.js App Router, PostgreSQL, and REST/SSE APIs.",
-        "Improved API reliability with strict schema validation, rate limiting, and automated integration tests.",
-        "Integrated streaming LLM assistants grounded in structured domain data.",
-      ],
-      technologies: ["TypeScript", "Next.js", "React", "Node.js", "PostgreSQL", "Docker"],
-    },
-    {
-      id: "exp-2",
-      role: "Software Developer Intern (Sample)",
-      company: "Example Digital Labs",
-      location: "Istanbul",
-      period: "2023 – 2024",
-      summary:
-        "Contributed to internal dashboards, automated testing pipelines, and Python data scripts.",
-      highlights: [
-        "Developed reusable React UI components and responsive layouts using Tailwind CSS.",
-        "Built Python automation utilities to clean and validate structured datasets.",
-      ],
-      technologies: ["React", "TypeScript", "Python", "Tailwind CSS", "Git"],
-    },
-  ],
+  experience: [],
   projects: [
     {
       id: "proj-cv-ai",
@@ -172,9 +142,9 @@ export const cvData: CvProfile = {
     { name: "English", level: "Professional Working Proficiency" },
   ],
   starterQuestions: [
-    "Summarize your software engineering experience.",
+    "Tell me about your background at Boğaziçi University.",
     "What is your primary tech stack?",
     "Tell me about your AI-Powered Interactive CV project.",
-    "Are you open to new engineering roles?",
+    "Are you open to internship opportunities?",
   ],
 };
