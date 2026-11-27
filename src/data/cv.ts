@@ -62,17 +62,17 @@ export interface CvProfile {
 
 export const cvData: CvProfile = {
   name: "Batuhan Seçkin",
-  title: "Full-Stack Software Engineer",
+  title: "Management Information Systems Student at Boğaziçi University",
   location: "Istanbul, Turkey",
-  availability: "Open to Software Engineering & AI Product Roles",
+  availability: "Open to Internships & Software / AI Roles",
   email: "hello@example.com",
   summary:
-    "Full-stack software engineer focused on building reliable web applications, clean APIs, and practical AI-assisted products with TypeScript, React, Next.js, and Python.",
+    "Management Information Systems undergraduate at Boğaziçi University focused on building reliable web applications, clean APIs, and practical AI-assisted products with TypeScript, React, Next.js, and Python.",
   links: [
     {
       label: "GitHub",
-      url: "https://github.com/yourusername",
-      handle: "github.com/yourusername",
+      url: "https://github.com/batuhanseckin0",
+      handle: "github.com/batuhanseckin0",
     },
     {
       label: "LinkedIn",
@@ -123,7 +123,7 @@ export const cvData: CvProfile = {
         "Streaming Server-Sent Events (SSE) endpoint with Zod input validation and sliding-window rate limits.",
       ],
       technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Zod", "Render"],
-      repoUrl: "https://github.com/yourusername/personal-cv-ai",
+      repoUrl: "https://github.com/batuhanseckin0/personal-cv-ai",
     },
     {
       id: "proj-task-api",
@@ -159,11 +159,12 @@ export const cvData: CvProfile = {
   ],
   education: [
     {
-      degree: "B.S. in Computer Engineering (Sample)",
-      institution: "Example University",
+      degree: "B.S. in Management Information Systems",
+      institution: "Boğaziçi University",
       location: "Istanbul, Turkey",
-      period: "2020 – 2024",
-      details: "Relevant coursework: Data Structures, Databases, Software Engineering, AI Systems.",
+      period: "Present",
+      details:
+        "Undergraduate student focusing on software engineering, information systems, databases, and AI-assisted products.",
     },
   ],
   languages: [
