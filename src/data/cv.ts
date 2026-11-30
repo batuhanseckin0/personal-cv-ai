@@ -76,8 +76,8 @@ export const cvData: CvProfile = {
     },
     {
       label: "LinkedIn",
-      url: "https://linkedin.com/in/yourusername",
-      handle: "linkedin.com/in/yourusername",
+      url: "https://www.linkedin.com/in/batuhan-seçkin-23038131b",
+      handle: "linkedin.com/in/batuhan-seçkin-23038131b",
     },
   ],
   experience: [],
