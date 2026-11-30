@@ -65,7 +65,7 @@ export const cvData: CvProfile = {
   title: "Management Information Systems Student at Boğaziçi University",
   location: "Istanbul, Turkey",
   availability: "Open to Internships & Software / AI Roles",
-  email: "hello@example.com",
+  email: "batuhanseckin05@gmail.com",
   summary:
     "Management Information Systems undergraduate at Boğaziçi University focused on building reliable web applications, clean APIs, and practical AI-assisted products with TypeScript, React, Next.js, and Python.",
   links: [
